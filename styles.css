@@ -1,0 +1,64 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f9f9f9;
+    color: #333;
+}
+header {
+    background: #0d1b2a;
+    color: gold;
+    padding: 20px;
+    text-align: center;
+}
+header .logo img {
+    height: 60px;
+}
+nav {
+    margin-top: 10px;
+}
+nav a {
+    color: gold;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.hero {
+    background: url('law-symbol.png') no-repeat center/cover;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+section {
+    padding: 40px 20px;
+}
+footer {
+    background: #0d1b2a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.float {
+    position: fixed;
+    bottom: 20px;
+    padding: 10px 15px;
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    animation: bounce 2s infinite;
+}
+.whatsapp {
+    background: #25D366;
+    right: 80px;
+}
+.call {
+    background: #007bff;
+    right: 20px;
+}
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+    40% {transform: translateY(-10px);}
+    60% {transform: translateY(-5px);}
+}
